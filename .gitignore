@@ -1,0 +1,36 @@
+# ── Secrets ─────────────────────────────────────────────────
+# Never commit real cookie values
+**/cookies.json
+
+# ── Playlists ────────────────────────────────────────────────
+# User-specific download lists — copy from *.example and fill in
+**/playlist.txt
+
+# ── Download artifacts ───────────────────────────────────────
+output/
+
+# Segment temp folders (created during download, deleted on success)
+**/*.segments/
+
+# Progress state (user-specific, changes every run)
+**/progress.json
+
+# ── .NET build output ────────────────────────────────────────
+**/bin/
+**/obj/
+
+# ── OS / editor ──────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.user
+.vs/
+.vscode/
+*.suo
+*.swp
+
+# ── Screenshots / local scratch files ────────────────────────
+Screenshot.png
+screenshot.png
+
+# ── Backup Playlist file ─────────────────────────────────────────────
+playlist.txt.bak

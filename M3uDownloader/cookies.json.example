@@ -1,0 +1,6 @@
+{
+    "CloudFront-Key-Pair-Id": "REPLACE_WITH_YOUR_VALUE",
+    "CloudFront-Policy": "REPLACE_WITH_YOUR_VALUE",
+    "CloudFront-Signature": "REPLACE_WITH_YOUR_VALUE",
+    "site_auth_token": "REPLACE_WITH_YOUR_VALUE"
+}
